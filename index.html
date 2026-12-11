@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Joel Mendoza · CV</title>
+<meta name="claude:search" content="Currículum digital de una sola página con barra lateral azul oscuro, foto en arco y secciones de experiencia, educación, cursos y referencias. Un selector cambia el enfoque entre perfil completo, desarrollo de software y soporte técnico. Se puede imprimir o guardar como PDF.">
+<meta name="description" content="CV de Wester Joel Mendoza Pila: Software Engineer y Technical Support en Quito, Ecuador.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="toolbar" role="toolbar" aria-label="Opciones del CV">
+  <div class="seg" role="tablist" aria-label="Enfoque del CV">
+    <button type="button" role="tab" data-view="completo" aria-selected="true">Perfil completo</button>
+    <button type="button" role="tab" data-view="software" aria-selected="false">Software Engineer</button>
+    <button type="button" role="tab" data-view="soporte" aria-selected="false">Technical Support</button>
+  </div>
+  <button type="button" class="print" id="btnPrint">Guardar como PDF</button>
+</div>
+
+<main class="paper">
+  <div class="arch-bg" aria-hidden="true"></div>
+
+  <header class="head">
+    <h1><span class="first">Wester Joel</span><span class="last">Mendoza Pila</span></h1>
+    <p class="role" id="role">Software Engineer · Technical Support</p>
+  </header>
+
+  <figure class="photo">
+    <img src="foto.jpg" alt="Foto de Joel Mendoza" width="400" height="400">
+  </figure>
+
+  <aside class="side">
+    <section>
+      <h2>Sobre mí</h2>
+      <p id="about"></p>
+    </section>
+
+    <section>
+      <h2>Contacto</h2>
+      <ul class="contact">
+        <li><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><a href="tel:+593992514455">+593 99 251 4455</a></li>
+        <li><svg viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5z"/></svg><span><a href="mailto:joel777.mendoza@gmail.com">joel777.mendoza@gmail.com</a><br><a href="mailto:joel-777@hotmail.es">joel-777@hotmail.es</a></span></li>
+        <li><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Quito, Ecuador</li>
+        <li><svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM8.3 18.3V9.9H5.7v8.4zM7 8.8a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zm11.3 9.5v-4.6c0-2.3-1.2-3.4-2.9-3.4a2.5 2.5 0 0 0-2.3 1.3V9.9h-2.5v8.4h2.5V14c0-1.1.2-2.2 1.6-2.2s1.4 1.3 1.4 2.3v4.2z"/></svg><a href="https://www.linkedin.com/in/joel-mendoza-524a48327/" target="_blank" rel="noopener">linkedin.com/in/joel-mendoza-524a48327</a></li>
+        <li><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.3 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg><a href="https://github.com/joelmendoza197" target="_blank" rel="noopener">github.com/joelmendoza197</a></li>
+      </ul>
+      <dl class="facts">
+        <div><dt>Fecha de nacimiento:</dt><dd>29-09-1997</dd></div>
+        <div><dt>Nacionalidad:</dt><dd>Ecuatoriano</dd></div>
+        <div><dt>Licencia de conducir:</dt><dd>Tipo B</dd></div>
+      </dl>
+    </section>
+
+    <section>
+      <h2>Idiomas</h2>
+      <div class="langs">
+        <div class="lang"><div class="ring" style="--p:100"><span>Nativo</span></div><b>Español</b></div>
+        <div class="lang"><div class="ring" style="--p:55"><span>Intermedio</span></div><b>Inglés</b></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Habilidades</h2>
+      <ul class="dots">
+        <li>Pensamiento analítico</li>
+        <li>Resolución de problemas</li>
+        <li>Atención al detalle</li>
+        <li>Comunicación efectiva</li>
+        <li>Atención y servicio al usuario</li>
+        <li>Trabajo en equipo</li>
+        <li>Colaboración entre equipos</li>
+        <li>Orientación a resultados</li>
+        <li>Gestión del tiempo</li>
+        <li>Priorización de tareas e incidencias</li>
+        <li>Documentación técnica</li>
+        <li>Gestión de conflictos</li>
+        <li>Responsabilidad</li>
+        <li>Aprendizaje continuo</li>
+        <li>Adaptabilidad</li>
+        <li>Proactividad y autonomía</li>
+      </ul>
+    </section>
+  </aside>
+
+  <div class="main">
+    <section>
+      <h2 class="pill">Experiencia laboral</h2>
+      <div id="jobs">
+        <article class="job" data-key="software">
+          <p class="job-role">Software Engineer</p>
+          <div class="job-line"><h3>Sovos Esdinamico S.A.</h3><span class="date">Abr 2022 – Nov 2024</span></div>
+          <ul class="bul">
+            <li>Brindé soporte a plataformas de facturación electrónica de los mercados de Chile y Perú mediante desarrollo y mantenimiento de funcionalidades de software utilizando Python, PHP y PL/pgSQL (PostgreSQL).</li>
+            <li>Analicé, diagnostiqué y corregí errores (bugs) de programación reportados por la mesa de soporte.</li>
+            <li>Implementé correcciones y mejoras de software mediante la metodología de trabajo Kanban.</li>
+            <li>Gestioné el ciclo de resolución de incidencias, desde el análisis de los requerimientos hasta la entrega de las soluciones al equipo de aseguramiento de calidad (QA).</li>
+            <li>Organicé versiones en repositorios de Azure mediante publicación con Git, para su posterior despliegue en los ambientes de pruebas y producción.</li>
+            <li>Coordiné las solicitudes de despliegue con los equipos responsables de la implementación en los ambientes UAT y PRD.</li>
+            <li>Administré permisos y ejecuté tareas operativas en servidores Linux dentro del ambiente de desarrollo (DEV).</li>
+            <li>Supervisé y validé procesos automatizados mediante tareas programadas en Cron/CronTab.</li>
+            <li>Monitoreé y validé el funcionamiento de microservicios desarrollados en Python.</li>
+            <li>Ejecuté, revisé y mantuve funciones y procesos almacenados en bases de datos PostgreSQL.</li>
+            <li>Validé la comunicación entre los componentes del backend, las bases de datos y los servicios de las aplicaciones.</li>
+            <li>Verifiqué la comunicación y configuración de Nginx como servidor web para aplicaciones frontend desarrolladas en PHP y JavaScript.</li>
+            <li>Realicé seguimiento a los cambios de software y coordiné actividades con los equipos de soporte, QA e infraestructura para asegurar la correcta implementación de las soluciones.</li>
+            <li>Validé los desarrollos y las correcciones antes de su entrega para el despliegue en los ambientes correspondientes.</li>
+          </ul>
+        </article>
+
+        <article class="job" data-key="soporte">
+          <p class="job-role">Support Analyst</p>
+          <div class="job-line"><h3>Sovos Esdinamico S.A.</h3><span class="date">Nov 2024 – Sep 2026</span></div>
+          <ul class="bul">
+            <li>Brindé soporte especializado a plataformas de facturación electrónica para clientes de Chile, Ecuador, Colombia y Perú.</li>
+            <li>Resolví incidentes relacionados con el flujo de emisión, procesamiento y validación de documentos electrónicos, a través del análisis de las respuestas del ente regulador.</li>
+            <li>Diagnostiqué problemas en la estructura y contenido de archivos, por medio de la identificación de inconsistencias que afectaban el proceso de facturación.</li>
+            <li>Analicé fallas e inconsistencias en los diferentes procesos involucrados en la facturación electrónica, proponiendo y ejecutando soluciones.</li>
+            <li>Atendí tickets de soporte Nivel 1 mediante seguimiento en plataformas de Jira y Salesforce.</li>
+            <li>Realicé análisis, diagnóstico, documentación y resolución de incidentes dentro de los tiempos establecidos cumpliendo las métricas de KPI.</li>
+            <li>Derivé incidencias que requerían intervención de equipos especializados hacia áreas de desarrollo u otros departamentos técnicos, por medio de la plataforma Jira.</li>
+            <li>Realicé conexiones a servidores remotos mediante aplicaciones de escritorio remoto de Windows y MobaXterm, recopilando información y evidencias necesarias para el diagnóstico y resolución de incidentes.</li>
+            <li>Analicé logs, datos y comportamientos de los procesos de los servidores remotos con la finalidad de identificar la causa e inconsistencias en la plataforma.</li>
+            <li>Ejecuté consultas y operaciones sobre bases de datos SQL y NoSQL como apoyo en el diagnóstico y resolución de incidentes.</li>
+            <li>Validé información almacenada en bases de datos para determinar el origen de fallas e inconsistencias reportadas.</li>
+            <li>Proporcioné al equipo de desarrollo información técnica, evidencias y pasos de diagnóstico encontrados en la plataforma para reproducir la causa del problema y su posterior resolución.</li>
+            <li>Brindé soporte técnico a clientes mediante telefonía IP, enfocado en diagnósticos y orientación durante la resolución de incidentes.</li>
+            <li>Apoyé en reuniones de soporte con clientes con el respaldo del análisis de incidentes y acciones necesarias para su resolución.</li>
+            <li>Dirigí ocasionalmente reuniones de soporte con clientes mediante la coordinación del análisis de incidentes y acciones necesarias para su resolución.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="pill">Habilidades técnicas</h2>
+      <div class="skills">
+        <div><h4>Lenguajes de programación</h4><p class="tags"><span>Python</span><span>PHP</span><span>JavaScript</span><span>PL/pgSQL</span></p></div>
+        <div><h4>Frameworks <small>(proyectos propios y tesis)</small></h4><p class="tags"><span>Laravel</span><span>React</span></p></div>
+        <div><h4>Bases de datos</h4><p class="tags"><span>PostgreSQL</span><span>MySQL</span><span>Oracle</span><span>SQL Server</span><span>MongoDB (NoSQL)</span></p></div>
+        <div><h4>Sistemas operativos</h4><p class="tags"><span>Linux</span><span>Windows (usuario)</span><span>macOS</span></p></div>
+        <div class="wide"><h4>Herramientas</h4><p class="tags"><span>Git / GitHub</span><span>Azure Repos</span><span>Jira</span><span>Salesforce</span><span>Nginx</span><span>Cron / CronTab</span><span>Escritorio remoto (RDP)</span><span>MobaXterm / SSH</span><span>Análisis de logs</span><span>Permisos en servidores Linux</span><span>Microsoft Office 365</span><span>Soporte a usuarios</span></p></div>
+        <div><h4>Metodologías ágiles</h4><p class="tags"><span>Kanban</span><span>SCRUM (conocimiento)</span></p></div>
+        <div><h4>IA para desarrollo</h4><p class="tags"><span>Devin</span><span>Cursor</span><span>Claude</span><span>Copilot</span></p></div>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="pill">Educación</h2>
+      <div class="edu">
+        <div class="job-line"><h3>Escuela Politécnica Nacional</h3><span class="date">2022</span></div>
+        <p class="sub">Tecnólogo en Análisis de Sistemas Informáticos</p>
+      </div>
+      <div class="edu">
+        <div class="job-line"><h3>Unidad Educativa “Yaruquí”</h3><span class="date">2015</span></div>
+        <p class="sub">Técnico en Servicios Contables</p>
+      </div>
+      <div class="edu">
+        <div class="job-line"><h3>Escuela Fiscal Mixta “Manabí”</h3><span class="date">2010</span></div>
+        <p class="sub">Primaria</p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="pill">Cursos y certificaciones</h2>
+      <ul class="certs">
+        <li><b>Devin Foundations Badge</b><span>Devin University · 2026</span></li>
+        <li><b>Python avanzado</b><span>LinkedIn Learning · 2026</span></li>
+        <li><b>Python para data science y big data esencial</b><span>LinkedIn Learning · 2026</span></li>
+        <li><b>Fundamentos de la programación: más allá de lo básico (Python)</b><span>LinkedIn Learning · 2026</span></li>
+        <li><b>PHP avanzado</b><span>LinkedIn Learning · 2025</span></li>
+        <li><b>PostgreSQL avanzado</b><span>LinkedIn Learning · 2025</span></li>
+        <li><b>MongoDB esencial</b><span>LinkedIn Learning · 2025</span></li>
+        <li><b>Descubre Microsoft 365 Copilot</b><span>LinkedIn Learning · 2025</span></li>
+        <li><b>Customer Service Foundations</b><span>LinkedIn Learning · 2025</span></li>
+        <li><b>Software Processes and Agile Practices</b><span>University of Alberta · 2025</span></li>
+        <li><b>Introduction to Software Product Management</b><span>University of Alberta · 2020</span></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2 class="pill">Referencias</h2>
+      <div class="refs">
+        <div><b>Cristian Vinueza</b><span>Manager en Soporte Técnico Sudamérica</span><a class="tel" href="tel:+593999026395">+593 99 902 6395</a></div>
+        <div><b>Paola Terán</b><span>Manager en Soporte Técnico Ecuador y Colombia</span><a class="tel" href="tel:+584140406824">+58 414-040-6824</a></div>
+        <div><b>Ing. Juan Pablo Pillajo</b><a class="tel" href="tel:+593995406166">+593 99 540 6166</a></div>
+        <div><b>Lic. Raquel Mendoza</b><a class="tel" href="tel:+593983011456">+593 98 301 1456</a></div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
